@@ -1,0 +1,15 @@
+========================================================
+任务1：Playwright 安装与配置验证
+========================================================
+Python 版本 : 3.13.14 (C:\Users\60928\.workbuddy\binaries\python\versions\3.13.12\python.exe)
+playwright 版本 : 1.66.1
+浏览器内核目录 : D:/ms-playwright
+   - D:/ms-playwright\.links
+   - D:/ms-playwright\chromium-1260
+   - D:/ms-playwright\chromium_headless_shell-1260
+   - D:/ms-playwright\ffmpeg-1013
+   - D:/ms-playwright\winldd-1007
+Chromium 可执行文件 : D:\ms-playwright\chromium-1260\chrome-win64\chrome.exe
+可执行文件存在 : True
+Chromium 版本 : 161.0.8219.4
+验证结论：Playwright 安装成功，Chromium 内核可用。
