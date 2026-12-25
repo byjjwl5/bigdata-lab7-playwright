@@ -1,0 +1,9 @@
+整页截图： C:\Users\60928\WorkBuddy\2026-11-27-09-52-33\bigdata_lab7\screenshots\baidu_full.png (96622 字节)
+页面标题： 百度一下，你就知道
+当前URL： https://www.baidu.com/
+页面源码长度： 715837
+选择器 #ci-submit-button            命中数量：1
+选择器 button:has-text('百度一下')      命中数量：1
+选择器 #chat-submit-button          命中数量：0
+选择器 #su                          命中数量：0
+元素截图： C:\Users\60928\WorkBuddy\2026-11-27-09-52-33\bigdata_lab7\screenshots\baidu_btn.png (3695 字节)，使用的选择器：#ci-submit-button
