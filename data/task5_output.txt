@@ -1,0 +1,12 @@
+============================================================
+任务5：浏览器上下文（BrowserContext）隔离验证
+============================================================
+ctx1 Cookie 总数： 10
+ctx1 是否有 user： True -> zhangsan
+ctx2 Cookie 总数： 9
+ctx2 是否有 user： False -> 无
+------------------------------------------------------------
+说明：ctx2 的 Cookie 列表往往并不为空，百度会自行写入 BIDUPSID、PSTM 等匿名标识，
+      判断隔离是否生效不能看列表是否为空，而要看手动写入的 user 是否跨上下文泄漏。
+结论：ctx1 有 user=zhangsan，ctx2 没有 user，两个上下文的 Cookie 互不可见，隔离生效。
+ctx2 自动生成的匿名 Cookie 示例： ['BIDUPSID', 'PSTM', 'H_PS_PSSID', 'BD_HOME', 'BAIDUID']
